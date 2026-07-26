@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Neige-Neige
+# SPDX-License-Identifier: AGPL-3.0-or-later
+#
 """Image Generator supporting multiple providers.
 
 Supports image generation from text prompts using Gemini or Qwen (Wanx).

@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Neige-Neige
+# SPDX-License-Identifier: AGPL-3.0-or-later
+#
 """Vision Engine for image analysis.
 
 Supports multiple vision providers: DeepSeek-VL, OpenAI, Qwen, Ollama, etc.
